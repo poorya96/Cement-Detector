@@ -1,0 +1,9 @@
+# YOLO Dataset Configuration for Cement Bag Detection
+# Update these paths to match your local dataset structure
+
+train: dataset/images/train
+val: dataset/images/val
+test: dataset/images/test
+
+nc: 1 # Number of classes
+names: ["cement"] # Class names
